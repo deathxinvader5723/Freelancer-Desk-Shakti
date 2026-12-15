@@ -1,0 +1,34 @@
+# Local Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment variables and credentials
+.env
+.env.local
+.env.*.local
+
+# Certificates and private keys
+*.pem
+*.key
+
+# Runtime logs and temporary files
+error_log.txt
+*.log
+
+# Editors and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build output
+build/
+dist/
+
+# Local-only tests/resource dumps
+test.py
+.docs/
