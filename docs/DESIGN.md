@@ -2,7 +2,7 @@
 
 The following palette documents the colors used in the application interface.
 
-![Freelancer Desk color palette](images/color-palette.png)
+![Freelancer Desk color palette](images/color-palette.svg)
 
 | Name | Hex value | Use |
 |---|---|---|
