@@ -28,8 +28,8 @@ The application brings four areas of freelancer administration into one interfac
 - [Installation and setup](docs/SETUP.md)
 - [Database structure](docs/DATABASE.md)
 - [Interface color palette](docs/DESIGN.md)
-- [Demo video information](docs/DEMO.md)
-- [Screenshots](docs/SCREENSHOTS.md)
+- **Screenshots:** will be added under `assets/screenshots/`.
+- **Demo video:** will be linked from `assets/demo/` (or embedded as a hosted video link if the file is too large for GitHub).
 
 ## Quick start
 
