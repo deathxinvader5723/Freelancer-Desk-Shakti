@@ -1,13 +1,15 @@
 # Freelancer Desk
 
 <p align="center">
-  <img src="LOGO.png" alt="Freelancer Desk logo" width="150">
+  <img src="LOGO.png" alt="Freelancer Desk logo" width="240">
 </p>
 
 <p align="center">
   A desktop application for managing freelance projects, clients, payments and skills.
   <br>
   Built with <strong>Python · Flet · MySQL</strong>
+  <br><br>
+  <em>A Class XII Computer Science project developed to fulfil the internal assessment requirement.</em>
 </p>
 
 <p align="center">
