@@ -82,4 +82,6 @@ Python · [Flet](https://flet.dev/) · MySQL · [MySQL Connector/Python](https:/
 
 ---
 
-**Project report:** The repository contains the source code and database schema. The accompanying Class XII project report provides the detailed explanation, workflow, database design and screenshots.
+## Project documentation
+
+The project report is temporarily unavailable while its personal information is reviewed and removed. A corrected copy will be published after verification.
