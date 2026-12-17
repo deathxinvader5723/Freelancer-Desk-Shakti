@@ -8,9 +8,9 @@
   A desktop application for managing freelance projects, clients, payments and skills.
   <br>
   Built with <strong>Python · Flet · MySQL</strong>
-  <br><br>
-  <em>A Class XII Computer Science project developed to fulfil the internal assessment requirement.</em>
 </p>
+
+This is my **Class XII Computer Science project**, developed to fulfil the internal assessment requirement.
 
 <p align="center">
   <a href="https://deathxinvader5723.github.io/Freelancer-Desk-Shakti/demo.html"><strong>▶ Watch the demo</strong></a>
