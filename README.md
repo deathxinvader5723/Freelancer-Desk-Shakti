@@ -84,4 +84,6 @@ Python · [Flet](https://flet.dev/) · MySQL · [MySQL Connector/Python](https:/
 
 ## Project documentation
 
-The project report is temporarily unavailable while its personal information is reviewed and removed. A corrected copy will be published after verification.
+[**Read the complete project documentation (PDF)**](docs/Freelancer%20Desk%20Documentation.pdf)
+
+The report covers the project overview, requirements, database design, implementation, application screenshots and source-code documentation.
