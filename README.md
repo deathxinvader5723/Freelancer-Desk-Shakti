@@ -1,53 +1,83 @@
 # Freelancer Desk
 
-![Freelancer Desk logo](LOGO.png)
+<p align="center">
+  <img src="LOGO.png" alt="Freelancer Desk logo" width="150">
+</p>
 
-**Freelancer Desk** is a desktop management application for organizing freelance work. It is built with **Python**, **Flet**, and **MySQL**.
+<p align="center">
+  A desktop application for managing freelance projects, clients, payments and skills.
+  <br>
+  Built with <strong>Python · Flet · MySQL</strong>
+</p>
 
-The application brings four areas of freelancer administration into one interface:
+<p align="center">
+  <a href="https://deathxinvader5723.github.io/Freelancer-Desk-Shakti/demo.html"><strong>▶ Watch the demo</strong></a>
+  ·
+  <a href="https://github.com/deathxinvader5723/Freelancer-Desk-Shakti"><strong>View source</strong></a>
+</p>
 
-- **Projects** — view and manage projects, their clients, status, dates, budgets, and required skills.
-- **Clients** — store and update client information.
-- **Payments** — record payments and review received and outstanding amounts.
-- **Skills** — maintain the skills that can be assigned to projects.
+---
 
-## Project files
+## Preview
 
-| File | What it contains |
+<p align="center">
+  <img src="docs/images/Screenshot%202026-12-16%20224909.png" width="49%" alt="Freelancer Desk application screenshot">
+  <img src="docs/images/Screenshot%202026-12-16%20224926.png" width="49%" alt="Freelancer Desk application screenshot">
+  <img src="docs/images/Screenshot%202026-12-16%20224937.png" width="49%" alt="Freelancer Desk application screenshot">
+  <img src="docs/images/Screenshot%202026-12-16%20224950.png" width="49%" alt="Freelancer Desk application screenshot">
+</p>
+
+## What it does
+
+- **Projects** — manage project details, clients, deadlines, budgets, statuses and assigned skills.
+- **Clients** — maintain client profiles and contact information.
+- **Payments** — record project payments and track earnings and outstanding balances.
+- **Skills** — maintain reusable skills and associate them with projects.
+
+The application uses five related MySQL tables, including a junction table for the many-to-many relationship between projects and skills. Database changes use explicit transactions, with rollback on failed operations.
+
+## Tech stack
+
+Python · [Flet](https://flet.dev/) · MySQL · [MySQL Connector/Python](https://dev.mysql.com/doc/connector-python/en/) · [python-dotenv](https://pypi.org/project/python-dotenv/)
+
+## Run locally
+
+**Requirements:** Python and access to a MySQL database.
+
+1. Clone this repository and open the project folder.
+   ```bash
+   git clone https://github.com/deathxinvader5723/Freelancer-Desk-Shakti.git
+   cd Freelancer-Desk-Shakti
+   ```
+
+2. Install the dependencies.
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Create the database and tables by running `database_schema.sql` in MySQL.
+
+4. Copy `.env.example` to `.env` and fill in your MySQL connection details. If your database provider requires SSL, set `DB_SSL_CA` to the path of its CA certificate.
+
+5. Start the application.
+   ```bash
+   python main.py
+   ```
+
+> Keep your `.env` file and database certificates local. Never commit credentials or private certificates.
+
+## Repository structure
+
+| Path | Purpose |
 |---|---|
-| [`main.py`](main.py) | Flet user interface, panels, tables, forms, and dialogs. |
-| [`backend.py`](backend.py) | MySQL operations used by the application. |
-| [`db.py`](db.py) | MySQL connection-pool configuration loaded from environment variables. |
-| [`error_handler.py`](error_handler.py) | Basic application error logging. |
-| [`database_schema.sql`](database_schema.sql) | SQL statements that create the database and its tables. |
-| [`requirements.txt`](requirements.txt) | Python packages required by the project. |
-| [`.env.example`](.env.example) | Template for local database configuration. It contains placeholders, not working credentials. |
+| `main.py` | Flet user interface |
+| `backend.py` | Database operations and validation |
+| `db.py` | Database connection pool |
+| `error_handler.py` | Error logging |
+| `database_schema.sql` | Database and table definitions |
+| `docs/images/` | Application screenshots |
+| `docs/demo.mp4` | Demo video |
 
-## Documentation
+---
 
-- [Installation and setup](docs/SETUP.md)
-- [Database structure](docs/DATABASE.md)
-- [Interface color palette](docs/DESIGN.md)
-- **Screenshots:** will be added under `assets/screenshots/`.
-- **Demo video:** will be linked from `assets/demo/` (or embedded as a hosted video link if the file is too large for GitHub).
-
-## Quick start
-
-1. Install the packages listed in `requirements.txt`.
-2. Create and configure a MySQL database using the instructions in [Installation and setup](docs/SETUP.md).
-3. Copy `.env.example` to `.env` and enter your own database connection details.
-4. Run the application with `python main.py`.
-
-## Technology
-
-- Python
-- Flet
-- MySQL
-- `mysql-connector-python`
-- `python-dotenv`
-
-## Important notes
-
-- This repository contains the application source code and database structure; it does **not** contain a live database export or user data.
-- Do not upload your `.env` file, database password, private key, or local CA certificate. The `.gitignore` file excludes these local files.
-- The demo video and final screenshots will be added to the documentation section when ready.
+**Project report:** The repository contains the source code and database schema. The accompanying Class XII project report provides the detailed explanation, workflow, database design and screenshots.
